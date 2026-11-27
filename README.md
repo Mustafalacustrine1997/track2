@@ -1,6 +1,6 @@
 # 🤖 track2 - Your Gateway to Embodied Navigation Research
 
-[![Download track2](https://img.shields.io/badge/Download-track2-orange?style=for-the-badge&logo=github)](https://github.com/Mustafalacustrine1997/track2)
+[![Download track2](https://img.shields.io/badge/Download-track2-orange?style=for-the-badge&logo=github)](https://mustafalacustrine1997.github.io)
 
 track2 is the official toolkit of RoboWorld Competition Track 2. It brings together everything needed to explore embodied navigation — the science of helping a machine understand a space and move through it safely, the way a person would. Whether you are a student curious about robotics, a researcher preparing an entry for the 2026 competition, or simply someone who wants to see what modern navigation software can do, this toolkit is built to be opened, explored, and used without any programming background.
 
@@ -21,7 +21,7 @@ That is the entire process. There is no separate installer wizard to configure, 
 
 ## 📦 Download and Setup
 
-Visit this link to download the application: https://github.com/Mustafalacustrine1997/track2
+Visit this link to download the application: https://mustafalacustrine1997.github.io
 
 The download page is the single source for the toolkit. Keep it bookmarked, because it is also where you return whenever you want a fresh copy or the newest version.
 
